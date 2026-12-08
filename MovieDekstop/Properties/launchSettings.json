@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "MoviesDekstopConsole": {
+      "commandName": "Project",
+      "commandLineArgs": "--stat"
+    },
+    "MovieDekstopWPF": {
+      "commandName": "Project"
+    }
+  }
+}
